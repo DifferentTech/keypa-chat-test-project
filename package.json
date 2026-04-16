@@ -16,8 +16,8 @@
   "dependencies": {
     "@ai-sdk/openai": "^3.0.0",
     "@ai-sdk/react": "^3.0.96",
-    "@copilotkit/react-core": "^1.51.4",
-    "@copilotkit/react-ui": "^1.51.4",
+    "@copilotkit/react-core": "^1.56.0",
+    "@copilotkit/react-ui": "^1.56.0",
     "@copilotkit/runtime": "^1.51.4",
     "@libsql/client": "^0.17.0",
     "@radix-ui/react-dialog": "^1.1.0",
